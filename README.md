@@ -1,15 +1,16 @@
-# 🌍 ViaPoliglota — App de Estudos de Italiano, Japonês e Chinês
+# 🌍 ViaPoliglota — App de Estudos de Italiano, Espanhol, Japonês e Chinês
 
-Aplicativo web completo e **100% offline** (em um único arquivo `index.html`) para organizar seus estudos, colocar conteúdos acumulados em dia e evoluir de forma estruturada em **Italiano 🇮🇹**, **Japonês 🇯🇵** e **Chinês Mandarim 🇨🇳**.
+Aplicativo web completo e **100% offline** (em um único arquivo `index.html`) para organizar seus estudos, colocar conteúdos acumulados em dia e evoluir de forma estruturada em **Italiano 🇮🇹**, **Espanhol 🇪🇸**, **Japonês 🇯🇵** e **Chinês Mandarim 🇨🇳**.
 
 ## ✨ O que o aplicativo oferece
 
 - **📖 Aba Exclusiva de Teoria Passo a Passo (do Zero Absoluto ao Avançado):**
   - Apostila interativa organizada por idioma e nível, com busca por assunto, explicações mastigadas passo a passo para quem nunca viu o idioma, tabelas-resumo, áudio normal e devagar (`🔊`/`🐢`), palavras-chave, erros comuns de brasileiros e botão **"Marcar aula como lida"**.
-- **🗺️ Trilhas Estruturadas do Zero Absoluto ao Avançado (63 unidades completas):**
-  - **🇮🇹 Italiano (A0 Zero Absoluto + CEFR A1 ao C2 — 22 unidades):** começa do alfabeto italiano, vogais abertas, palavras de sobrevivência (*Ciao, Sì, No, Grazie, Per favore*), números 0–20, cores, dias e primeiras frases (*Mi chiamo, Mi piace*) antes de avançar do A1 ao C2!
-  - **🇯🇵 Japonês (Zero Absoluto + JLPT N5 ao N1 — 19 unidades):** começa explicando sem susto os 3 alfabetos, as 5 vogais (`あ・い・う・え・お`), Hiragana dividido em duas etapas leves + acentos (`゛/゜`), primeiras expressões (*Hai, Iie, Arigatou, Sumimasen*) e números 1–10 antes de entrar no N5 ao N1!
-  - **🇨🇳 Chinês Mandarim (Zero Absoluto + HSK 1 ao HSK 6 — 22 unidades):** começa explicando Hanzi vs. Pinyin, os 4 tons com exemplos fáceis (`mā/má/mǎ/mà`), os 6 sons diferentes do Pinyin, palavras de sobrevivência (*Nǐ hǎo, Xièxie, Duìbuqǐ, Zàijiàn*), números 0–10 e pronomes antes de avançar do HSK 1 ao HSK 6!
+- **🗺️ Trilhas Estruturadas do Zero Absoluto ao Avançado (85 unidades completas):**
+  - **🇮🇹 Italiano (A0 Zero Absoluto + CEFR A1 ao C2 — 22 unidades):** começa do alfabeto italiano, vogais abertas, palavras de sobrevivência, números 0–20, cores, dias e primeiras frases antes de avançar do A1 ao C2!
+  - **🇪🇸 Espanhol (A0 Zero Absoluto + CEFR/DELE A1 ao C2 — 22 unidades):** começa do alfabeto espanhol (`ñ`, `¿ ¡`, vogais limpas), palavras de sobrevivência (*Hola, Sí, No, Gracias, Por favor*), números, cores, dias masculinos e `Me llamo / Me gusta`, avançando por `Ser/Estar/Hay`, passados, `Por vs. Para`, Subjuntivo, Perífrasis, Espanha vs. América Latina (*voseo*) e adeus ao portunhol!
+  - **🇯🇵 Japonês (Zero Absoluto + JLPT N5 ao N1 — 19 unidades):** começa explicando sem susto os 3 alfabetos, as 5 vogais (`あ・い・う・え・お`), Hiragana em etapas leves + acentos (`゛/゜`), primeiras expressões e números 1–10 antes de entrar no N5 ao N1!
+  - **🇨🇳 Chinês Mandarim (Zero Absoluto + HSK 1 ao HSK 6 — 22 unidades):** começa explicando Hanzi vs. Pinyin, os 4 tons com exemplos fáceis (`mā/má/mǎ/mà`), os 6 sons diferentes do Pinyin, palavras de sobrevivência, números 0–10 e pronomes antes de avançar do HSK 1 ao HSK 6!
 - **🏋️ 7 Atividades Completas por Unidade:**
   - `📐 Gramática & Teoria` com tabelas, exemplos com áudio nativo e quiz comentado.
   - `🧩 Vocabulário` com áudio normal/lento e adição automática aos flashcards.
