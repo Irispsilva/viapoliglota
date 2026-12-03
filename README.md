@@ -4,10 +4,12 @@ Aplicativo web completo e **100% offline** (em um único arquivo `index.html`) p
 
 ## ✨ O que o aplicativo oferece
 
-- **🗺️ Trilhas Estruturadas por Nível de Proficiência (51 unidades completas):**
-  - **🇮🇹 Italiano (CEFR A1 ao C2 — 18 unidades):** Fonética, artigos, Presente, Passato Prossimo, Preposizioni Articolate, Imperfetto, Futuro, Pronomes, Condizionale, CI/NE, Congiuntivo, Periodo Ipotetico, Passiva, Italiano Formal (`Lei`), Passato Remoto, Gerúndio/Particípio Absoluto, Registro Culto, Regionalismos e Falsos Amigos.
-  - **🇯🇵 Japonês (JLPT N5 ao N1 — 15 unidades):** Hiragana, Katakana, Partículas (`は・が・を・に・で`), Forma `ます`, Adjetivos `い/な`, Forma `て` (`〜ている` / `〜てください`), Formas Casuais, Dar/Receber (`あげる・もらう・くれる`), Condicional `たら`, Passiva/Causativa/Potencial, `〜ために / 〜ように / 〜そう`, Keigo (`敬語`), Estruturas N2, Japonês de Negócios, Gramática N1, Onomatopeias e `四字熟語`.
-  - **🇨🇳 Chinês Mandarim (HSK 1 ao HSK 6 — 18 unidades):** Pinyin e 4 Tons + Tom Neutro, ordem SVO e classificadores (`个/两`), `想/要/会` e `不 vs 没`, Aspecto (`了/过/正在`), Comparações (`比`), Complemento de Grau (`得`), Estrutura `把` e Complementos de Resultado, Direcionais (`来/去`), Voz Passiva (`被`), Conectivos lógicos HSK 4, `连...都` / `是...的`, Falsos Amigos JP↔ZH, Chengyu (`成语`), Linguagem Escrita, Sinônimos HSK 6 e Chinês Clássico no Moderno.
+- **📖 Aba Exclusiva de Teoria Passo a Passo (do Zero Absoluto ao Avançado):**
+  - Apostila interativa organizada por idioma e nível, com busca por assunto, explicações mastigadas passo a passo para quem nunca viu o idioma, tabelas-resumo, áudio normal e devagar (`🔊`/`🐢`), palavras-chave, erros comuns de brasileiros e botão **"Marcar aula como lida"**.
+- **🗺️ Trilhas Estruturadas do Zero Absoluto ao Avançado (63 unidades completas):**
+  - **🇮🇹 Italiano (A0 Zero Absoluto + CEFR A1 ao C2 — 22 unidades):** começa do alfabeto italiano, vogais abertas, palavras de sobrevivência (*Ciao, Sì, No, Grazie, Per favore*), números 0–20, cores, dias e primeiras frases (*Mi chiamo, Mi piace*) antes de avançar do A1 ao C2!
+  - **🇯🇵 Japonês (Zero Absoluto + JLPT N5 ao N1 — 19 unidades):** começa explicando sem susto os 3 alfabetos, as 5 vogais (`あ・い・う・え・お`), Hiragana dividido em duas etapas leves + acentos (`゛/゜`), primeiras expressões (*Hai, Iie, Arigatou, Sumimasen*) e números 1–10 antes de entrar no N5 ao N1!
+  - **🇨🇳 Chinês Mandarim (Zero Absoluto + HSK 1 ao HSK 6 — 22 unidades):** começa explicando Hanzi vs. Pinyin, os 4 tons com exemplos fáceis (`mā/má/mǎ/mà`), os 6 sons diferentes do Pinyin, palavras de sobrevivência (*Nǐ hǎo, Xièxie, Duìbuqǐ, Zàijiàn*), números 0–10 e pronomes antes de avançar do HSK 1 ao HSK 6!
 - **🏋️ 7 Atividades Completas por Unidade:**
   - `📐 Gramática & Teoria` com tabelas, exemplos com áudio nativo e quiz comentado.
   - `🧩 Vocabulário` com áudio normal/lento e adição automática aos flashcards.
